@@ -1,0 +1,4 @@
+interface:
+  display_name: "DB Inspector"
+  short_description: "Inspect MySQL and PostgreSQL database schemas and indexes"
+  default_prompt: "I need to understand a MySQL or PostgreSQL database. Help me inspect its schema, tables, indexes, and relationships."
